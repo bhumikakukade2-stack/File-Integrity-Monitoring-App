@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #050a18;
+    background-image:
+      radial-gradient(circle at 15% 15%, rgba(37, 99, 235, 0.12) 0%, transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(56, 189, 248, 0.08) 0%, transparent 45%);
+    min-height: 100vh;
+    color: #e2e8f0;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[#0b1426]/80 backdrop-blur-xl border border-slate-800/80 rounded-2xl shadow-xl;
+  }
+
+  .glass-panel {
+    @apply bg-[#0f1c36]/75 backdrop-blur-md border border-blue-900/40 rounded-xl;
+  }
+
+  .cyber-input {
+    @apply w-full bg-[#060d1f]/90 border border-slate-700/80 rounded-xl px-4 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/25 transition;
+  }
+
+  .cyber-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-500 hover:from-blue-500 hover:to-sky-400 text-white font-semibold text-sm shadow-lg shadow-blue-600/25 disabled:opacity-50 disabled:cursor-not-allowed transition-all;
+  }
+
+  .cyber-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 text-slate-200 font-medium text-sm disabled:opacity-50 disabled:cursor-not-allowed transition-all;
+  }
+
+  .cyber-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-red-600/90 hover:bg-red-500 text-white font-semibold text-sm shadow-lg shadow-red-600/20 disabled:opacity-50 transition-all;
+  }
+}
+
+.cyber-grid-bg {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(30, 58, 138, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 58, 138, 0.14) 1px, transparent 1px);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060b19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
